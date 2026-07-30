@@ -55,10 +55,11 @@
   .nav a:hover{border-bottom-color:var(--accent)}
 
   /* ---- hero ---- */
-  .hero{position:relative;color:#fff;background:
-      radial-gradient(115% 85% at 88% 12%, rgba(255,255,255,.19) 0%, transparent 55%),
-      linear-gradient(112deg, var(--navy) 0%, var(--navy-2) 62%, var(--navy) 100%);
-    overflow:hidden}
+  .hero{position:relative;color:#fff;overflow:hidden;background-color:var(--navy);
+    background-image:
+      linear-gradient(100deg, var(--navy) 0%, var(--navy) 30%, #14532DE8 48%, #14532DA6 72%, #14532D59 100%),
+      url('https://images.unsplash.com/photo-1761637823293-f96835ec5038?auto=format&fit=crop&w=1400&q=60');
+    background-size:cover,cover;background-position:center,center right}
   .hero::after{content:'';position:absolute;inset:auto -10% -55% 55%;height:120%;
     background:radial-gradient(closest-side, rgba(255,255,255,.10), transparent);pointer-events:none}
   .hero .wrap{position:relative;padding-top:76px;padding-bottom:82px;max-width:var(--wrap)}
@@ -99,6 +100,8 @@
     background:var(--navy);color:#fff}
   .why-ic svg{width:22px;height:22px}
   .why-item p{color:var(--muted);font-size:.95rem}
+  .why-media{display:grid;gap:18px;align-content:start}
+  .why-photo{width:100%;height:250px;object-fit:cover;border-radius:10px;background:var(--off)}
   .panel{background:var(--navy);color:#fff;border-radius:10px;padding:34px 30px}
   .panel h3{font-size:1.3rem;font-weight:800}
   .panel p{color:rgba(255,255,255,.84);font-size:.97rem}
@@ -266,14 +269,17 @@
           </div>
       </div>
     </div>
-    <aside class="panel">
+    <div class="why-media">
+      <img class="why-photo" src="https://images.unsplash.com/photo-1711098256574-7b497260cdc9?auto=format&fit=crop&w=760&q=65" alt="Paved patio with garden furniture" loading="lazy" width="900" height="600">
+      <aside class="panel">
       <h3>Free site visit</h3>
       <p>Every garden is different. We would rather come and look, take some measurements and quote you honestly than guess over the phone.</p>
       <div class="stat">
         <div><strong>Free</strong><span>Site visit</span></div><div><strong>Clifton</strong><span>Nottingham based</span></div>
       </div>
       <a class="btn btn-p" href="tel:07552785666"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg> Call now</a>
-    </aside>
+      </aside>
+    </div>
   </div>
 </section>
 
