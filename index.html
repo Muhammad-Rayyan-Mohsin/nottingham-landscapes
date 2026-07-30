@@ -1,0 +1,348 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nottingham Landscapes | Landscaping &amp; garden design in Nottingham</title>
+<meta name="description" content="Nottingham Landscapes — landscaping and garden design in Clifton, Nottingham. Patios, fencing, turfing and decking. Free quotes. Call 07552 785666.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%2314532D'/><text x='16' y='22' font-family='Archivo,Arial' font-size='16' font-weight='800' fill='white' text-anchor='middle'>NL</text></svg>">
+<style>
+  :root{
+    --navy:#14532D; --navy-2:#227845; --accent:#84CC16; --accent-d:#6BA80F;
+    --ink:#1B1F24; --muted:#5F6B7C; --line:#E3E8EF; --off:#F6F8FB; --white:#fff;
+    --wrap:1180px;
+  }
+  *,*::before,*::after{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;font-family:'Archivo',Arial,sans-serif;color:var(--ink);background:var(--white);
+       font-size:17px;line-height:1.6;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{margin:0;font-weight:800;line-height:1.15;letter-spacing:-.02em}
+  h1{font-size:clamp(2.1rem,5vw,3rem)}
+  h2{font-size:clamp(1.6rem,3.4vw,2.25rem)}
+  h3{font-size:1.075rem;font-weight:700;letter-spacing:0}
+  p{margin:.5rem 0 0}
+  a{color:inherit;text-decoration:none}
+  img,svg{display:block;max-width:100%}
+  .wrap{width:100%;max-width:var(--wrap);margin:0 auto;padding:0 24px}
+  .narrow{max-width:820px}
+  .eyebrow{font-size:.78rem;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent);margin:0 0 .6rem}
+  .lede{color:var(--muted);font-size:1.05rem;max-width:58ch}
+  .rule{width:64px;height:5px;background:var(--accent);border-radius:2px;margin:1.1rem 0 0}
+
+  /* ---- top bar ---- */
+  .topbar{border-bottom:1px solid var(--line);background:var(--white)}
+  .topbar .wrap{display:flex;align-items:center;justify-content:space-between;gap:20px;padding-top:14px;padding-bottom:14px}
+  .brand{display:flex;align-items:center;gap:12px}
+  .brand-mark{width:54px;height:54px;flex:0 0 auto;border-radius:50%;background:var(--navy);
+    border:2.5px solid var(--accent);display:grid;place-items:center;color:#fff;font-weight:800;font-size:1.05rem;letter-spacing:.02em}
+  .brand-txt strong{display:block;font-size:1.06rem;font-weight:800;line-height:1.15;letter-spacing:-.01em}
+  .brand-txt span{font-size:.74rem;font-weight:600;letter-spacing:.11em;text-transform:uppercase;color:var(--muted)}
+  .callbox{display:flex;align-items:stretch;border-radius:4px;overflow:hidden;box-shadow:0 2px 10px rgba(20,30,60,.13)}
+  .callbox .lab{background:var(--navy);color:#fff;padding:11px 16px;font-size:.72rem;font-weight:700;
+    letter-spacing:.09em;text-transform:uppercase;display:grid;place-items:center;line-height:1.25;text-align:right}
+  .callbox .num{background:var(--accent);color:#fff;padding:11px 22px;font-size:1.32rem;font-weight:800;
+    display:flex;align-items:center;letter-spacing:-.01em;white-space:nowrap}
+  .callbox:hover .num{background:var(--accent-d)}
+
+  /* ---- nav ---- */
+  .nav{border-bottom:1px solid var(--line);background:var(--white);position:sticky;top:0;z-index:20}
+  .nav .wrap{display:flex;flex-wrap:wrap;gap:0 26px}
+  .nav a{padding:15px 0;font-size:.79rem;font-weight:700;letter-spacing:.09em;text-transform:uppercase;
+    color:var(--navy);white-space:nowrap;border-bottom:3px solid transparent}
+  .nav a:hover{border-bottom-color:var(--accent)}
+
+  /* ---- hero ---- */
+  .hero{position:relative;color:#fff;background:
+      radial-gradient(115% 85% at 88% 12%, rgba(255,255,255,.19) 0%, transparent 55%),
+      linear-gradient(112deg, var(--navy) 0%, var(--navy-2) 62%, var(--navy) 100%);
+    overflow:hidden}
+  .hero::after{content:'';position:absolute;inset:auto -10% -55% 55%;height:120%;
+    background:radial-gradient(closest-side, rgba(255,255,255,.10), transparent);pointer-events:none}
+  .hero .wrap{position:relative;padding-top:76px;padding-bottom:82px;max-width:var(--wrap)}
+  .hero-in{max-width:660px}
+  .hero h1{text-shadow:0 2px 18px rgba(0,0,0,.22)}
+  .hero p.sub{margin-top:1.15rem;font-size:1.1rem;color:rgba(255,255,255,.9);max-width:52ch}
+  .cta-row{display:flex;flex-wrap:wrap;gap:12px;margin-top:2rem}
+  .btn{display:inline-flex;align-items:center;gap:9px;border:0;cursor:pointer;font-family:inherit;
+    font-size:.86rem;font-weight:800;letter-spacing:.09em;text-transform:uppercase;padding:16px 26px;border-radius:3px}
+  .btn svg{width:18px;height:18px}
+  .btn-p{background:var(--accent);color:#fff}
+  .btn-p:hover{background:var(--accent-d)}
+  .btn-g{background:rgba(255,255,255,.1);color:#fff;box-shadow:inset 0 0 0 1.5px rgba(255,255,255,.55)}
+  .btn-g:hover{background:rgba(255,255,255,.19)}
+  .trust{display:flex;align-items:center;gap:10px;margin-top:2rem;font-size:.92rem;color:rgba(255,255,255,.92)}
+  .star{width:17px;height:17px;fill:rgba(255,255,255,.28)}
+  .star.on{fill:#FFC13B}
+  .reviews .star{fill:var(--line)}
+  .reviews .star.on{fill:#F5A524}
+
+  /* ---- service cards ---- */
+  .svcs{background:var(--off);border-bottom:1px solid var(--line)}
+  .svcs .wrap{padding-top:64px;padding-bottom:64px}
+  .svc-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(228px,1fr));gap:20px;margin-top:2.2rem}
+  .svc{background:#fff;border:1px solid var(--line);border-radius:8px;padding:26px 22px 24px;
+    transition:transform .18s ease, box-shadow .18s ease}
+  .svc:hover{transform:translateY(-3px);box-shadow:0 12px 28px rgba(20,30,60,.10)}
+  .svc-ic{display:grid;place-items:center;width:56px;height:56px;border-radius:50%;
+    border:2px solid var(--accent);color:var(--navy);margin-bottom:16px}
+  .svc-ic svg{width:26px;height:26px}
+  .svc p{color:var(--muted);font-size:.95rem}
+
+  /* ---- why ---- */
+  .why .wrap{padding-top:72px;padding-bottom:72px;display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+  .why-list{display:grid;gap:26px;margin-top:1.8rem}
+  .why-item{display:flex;gap:16px}
+  .why-ic{flex:0 0 auto;display:grid;place-items:center;width:46px;height:46px;border-radius:8px;
+    background:var(--navy);color:#fff}
+  .why-ic svg{width:22px;height:22px}
+  .why-item p{color:var(--muted);font-size:.95rem}
+  .panel{background:var(--navy);color:#fff;border-radius:10px;padding:34px 30px}
+  .panel h3{font-size:1.3rem;font-weight:800}
+  .panel p{color:rgba(255,255,255,.84);font-size:.97rem}
+  .panel .stat{display:flex;gap:26px;flex-wrap:wrap;margin-top:26px;padding-top:24px;border-top:1px solid rgba(255,255,255,.18)}
+  .panel .stat div strong{display:block;font-size:1.75rem;font-weight:800;letter-spacing:-.02em}
+  .panel .stat div span{font-size:.78rem;letter-spacing:.08em;text-transform:uppercase;color:rgba(255,255,255,.72)}
+  .panel .btn{margin-top:26px}
+
+  /* ---- process ---- */
+  .proc{background:var(--off);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+  .proc .wrap{padding-top:68px;padding-bottom:68px}
+  .steps{list-style:none;margin:2.4rem 0 0;padding:0;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(215px,1fr));gap:26px}
+  .step-n{display:grid;place-items:center;width:42px;height:42px;border-radius:50%;background:var(--accent);
+    color:#fff;font-weight:800;margin-bottom:14px}
+  .step p{color:var(--muted);font-size:.95rem}
+
+  /* ---- areas ---- */
+  .areas .wrap{padding-top:68px;padding-bottom:68px}
+  .areas ul{list-style:none;margin:2rem 0 0;padding:0;display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(158px,1fr));gap:1px;background:var(--line);
+    border:1px solid var(--line);border-radius:8px;overflow:hidden}
+  .areas li{background:#fff;padding:15px 18px;font-weight:600;font-size:.9rem;letter-spacing:.02em}
+
+  /* ---- reviews ---- */
+  .reviews{background:var(--off);border-top:1px solid var(--line)}
+  .reviews .wrap{padding-top:66px;padding-bottom:66px;text-align:center}
+  .rating-row{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-bottom:1.4rem}
+  .rating-row strong{font-size:1.28rem;font-weight:800;margin-left:4px}
+  .rating-row span{color:var(--muted);font-size:.95rem}
+  .reviews blockquote{margin:0;font-size:clamp(1.15rem,2.4vw,1.5rem);font-weight:600;line-height:1.45;
+    letter-spacing:-.01em;max-width:44ch;margin-inline:auto}
+  .reviews blockquote::before{content:'\201C'}
+  .reviews blockquote::after{content:'\201D'}
+  .reviews cite{display:block;margin-top:1.1rem;font-style:normal;font-size:.8rem;font-weight:700;
+    letter-spacing:.1em;text-transform:uppercase;color:var(--muted)}
+  .reviews .lede{margin-inline:auto;text-align:center}
+
+  /* ---- contact ---- */
+  .contact{background:var(--navy);color:#fff}
+  .contact .wrap{padding-top:72px;padding-bottom:72px;display:grid;
+    grid-template-columns:1fr 1fr;gap:56px;align-items:center}
+  .contact h2{max-width:22ch}
+  .contact .lede{color:rgba(255,255,255,.85)}
+  .contact .rule{margin-bottom:1.4rem}
+  .contact-card{background:#fff;color:var(--ink);border-radius:10px;padding:12px 8px}
+  .contact-row{display:flex;align-items:center;gap:15px;padding:17px 20px;border-bottom:1px solid var(--line)}
+  .contact-row:last-child{border-bottom:0}
+  a.contact-row:hover{background:var(--off)}
+  .contact-row .ic{width:22px;height:22px;flex:0 0 auto;color:var(--accent)}
+  .contact-row span{display:block;font-weight:700;font-size:1rem;overflow-wrap:anywhere}
+  .contact-row strong{display:block;font-size:.72rem;font-weight:700;letter-spacing:.11em;
+    text-transform:uppercase;color:var(--muted);margin-bottom:2px}
+
+  /* ---- footer ---- */
+  footer{background:#12161C;color:rgba(255,255,255,.62);font-size:.87rem}
+  footer .wrap{padding-top:38px;padding-bottom:38px;display:flex;flex-wrap:wrap;gap:18px;justify-content:space-between}
+  footer strong{color:#fff;font-weight:700}
+  .note{font-size:.78rem;color:rgba(255,255,255,.42);max-width:56ch;line-height:1.5}
+
+  @media (max-width:860px){
+    .why .wrap,.contact .wrap{grid-template-columns:1fr;gap:38px}
+    .topbar .wrap{flex-direction:column;align-items:flex-start;gap:14px}
+    .callbox{width:100%}
+    .callbox .num{flex:1;justify-content:center}
+    .hero .wrap{padding-top:52px;padding-bottom:58px}
+  }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Nottingham Landscapes home">
+      <span class="brand-mark">NL</span>
+      <span class="brand-txt"><strong>Nottingham Landscapes</strong><span>Landscaping &amp; garden design</span></span>
+    </a>
+    <a class="callbox" href="tel:07552785666">
+      <span class="lab">Free site<br>visit</span>
+      <span class="num">07552 785666</span>
+    </a>
+  </div>
+</header>
+
+<nav class="nav" aria-label="Services">
+  <div class="wrap"><a href="#services">Patios &amp; paving</a><a href="#services">Fencing</a><a href="#services">Turfing &amp; lawns</a><a href="#services">Planting &amp; borders</a><a href="#areas">Areas</a><a href="#contact">Contact</a></div>
+</nav>
+
+<section class="hero" id="top">
+  <div class="wrap">
+    <div class="hero-in">
+      <h1>Gardens in Nottingham, designed and built properly</h1>
+      <div class="rule"></div>
+      <p class="sub">Patios, fencing, turf, decking and full garden transformations across Nottingham. Free site visit and a written quote before anything starts.</p>
+      <div class="cta-row">
+        <a class="btn btn-p" href="tel:07552785666"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg> Call 07552 785666</a>
+        
+      </div>
+      
+    </div>
+  </div>
+</section>
+
+<section class="svcs" id="services">
+  <div class="wrap">
+    <p class="eyebrow">What we do</p>
+    <h2>Landscaping and garden work</h2>
+    <div class="svc-grid">
+        <article class="svc">
+          <span class="svc-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3l7 7-3 3-7-7 3-3ZM11 9 6 14M4 16l4 4 2-2-4-4-2 2Z"/></svg></span>
+          <h3>Patios &amp; paving</h3>
+          <p>Indian sandstone, porcelain and block paving laid on proper foundations.</p>
+        </article>
+        <article class="svc">
+          <span class="svc-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V8l3-3 3 3v13M14 21V8l3-3 3 3v13M2 12h20M2 16h20"/></svg></span>
+          <h3>Fencing</h3>
+          <p>Closeboard, panel and trellis fencing, posts concreted in to last.</p>
+        </article>
+        <article class="svc">
+          <span class="svc-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20c0-8 6-14 16-15 0 10-5 16-13 16H4v-1ZM7 20c2-5 5-8 9-10"/></svg></span>
+          <h3>Turfing &amp; lawns</h3>
+          <p>Old lawns lifted, ground levelled, fresh turf laid and fed.</p>
+        </article>
+        <article class="svc">
+          <span class="svc-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22v-5M12 17 6 12h3L6 7h3L12 3l3 4h3l-3 5h3l-6 5"/></svg></span>
+          <h3>Planting &amp; borders</h3>
+          <p>Borders dug, planted and mulched with plants suited to the spot.</p>
+        </article>
+        <article class="svc">
+          <span class="svc-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 8 12 3 3 8v8l9 5 9-5V8ZM3 8l9 5 9-5M12 13v8"/></svg></span>
+          <h3>Decking &amp; sleepers</h3>
+          <p>Raised decks, steps and sleeper beds built square and level.</p>
+        </article>
+        <article class="svc">
+          <span class="svc-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3l7 7-3 3-7-7 3-3ZM11 9 6 14M4 16l4 4 2-2-4-4-2 2Z"/></svg></span>
+          <h3>Full redesigns</h3>
+          <p>Whole gardens taken from overgrown to finished, one team throughout.</p>
+        </article>
+    </div>
+  </div>
+</section>
+
+<section class="why" id="why">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Why choose us</p>
+      <h2>Built to still look right in five years</h2>
+      <div class="rule"></div>
+      <div class="why-list">
+          <div class="why-item">
+            <span class="why-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3l7 7-3 3-7-7 3-3ZM11 9 6 14M4 16l4 4 2-2-4-4-2 2Z"/></svg></span>
+            <div><h3>The groundwork matters</h3><p>Proper sub-base and drainage. It is the part you never see and the reason paving stays flat.</p></div>
+          </div>
+          <div class="why-item">
+            <span class="why-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 21h8M7 13h6M9 21c1.6-1.6 2.2-3 2.2-5.4V9.6A4.6 4.6 0 0 1 16 5c1.3 0 2.2.4 3 1"/></svg></span>
+            <div><h3>Written quotes</h3><p>A clear price broken down by the work, agreed before we lift a spade.</p></div>
+          </div>
+          <div class="why-item">
+            <span class="why-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20ZM12 7v5l3.5 2"/></svg></span>
+            <div><h3>We finish the job</h3><p>One garden at a time, so we are not disappearing to another site halfway through.</p></div>
+          </div>
+          <div class="why-item">
+            <span class="why-ic"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 16V7h11v9M14 10h4l3 3v3h-7M6.5 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4ZM17.5 20a2 2 0 1 0 0-4 2 2 0 0 0 0 4Z"/></svg></span>
+            <div><h3>We clear up</h3><p>Spoil, old fencing and rubble taken away and disposed of properly.</p></div>
+          </div>
+      </div>
+    </div>
+    <aside class="panel">
+      <h3>Free site visit</h3>
+      <p>Every garden is different. We would rather come and look, take some measurements and quote you honestly than guess over the phone.</p>
+      <div class="stat">
+        <div><strong>Free</strong><span>Site visit</span></div><div><strong>Clifton</strong><span>Nottingham based</span></div>
+      </div>
+      <a class="btn btn-p" href="tel:07552785666"><svg class="" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg> Call now</a>
+    </aside>
+  </div>
+</section>
+
+<section class="proc">
+  <div class="wrap">
+    <p class="eyebrow">How it works</p>
+    <h2>From overgrown to finished</h2>
+    <ol class="steps">
+          <li class="step">
+            <span class="step-n">1</span>
+            <h3>Site visit</h3>
+            <p>We come out, look at the space, and talk through what is realistic and what it costs.</p>
+          </li>
+          <li class="step">
+            <span class="step-n">2</span>
+            <h3>Written quote</h3>
+            <p>A clear price and a plan, broken down so you can see what you are paying for.</p>
+          </li>
+          <li class="step">
+            <span class="step-n">3</span>
+            <h3>We build it</h3>
+            <p>Groundwork first, then the hard landscaping, then planting and turf.</p>
+          </li>
+          <li class="step">
+            <span class="step-n">4</span>
+            <h3>Cleared and handed over</h3>
+            <p>Everything taken away, and advice on looking after it through the first year.</p>
+          </li>
+    </ol>
+  </div>
+</section>
+
+<section class="areas" id="areas">
+  <div class="wrap">
+    <p class="eyebrow">Where we work</p>
+    <h2>Nottingham and surrounding areas</h2>
+    <ul><li>Clifton</li><li>West Bridgford</li><li>Wilford</li><li>Ruddington</li><li>Beeston</li><li>Nottingham city</li><li>Long Eaton</li><li>Stapleford</li><li>Cotgrave</li><li>Bingham</li><li>Keyworth</li><li>Gamston</li></ul>
+  </div>
+</section>
+
+
+
+<section class="contact" id="contact">
+  <div class="wrap">
+    <div>
+      <p class="eyebrow">Get in touch</p>
+      <h2>Book a free site visit</h2>
+      <div class="rule"></div>
+      <p class="lede">Send a couple of photos of the garden and a rough idea of what you want, or just call. We will arrange a time to come and price it up.</p>
+    </div>
+    <div class="contact-card">
+      <a class="contact-row" href="tel:07552785666"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h3l2 5-2.5 1.5a12 12 0 0 0 6 6L16 13l5 2v3a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></svg><span><strong>Free site visit</strong>07552 785666</span></a>
+      
+      <div class="contact-row"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s7-6 7-12a7 7 0 1 0-14 0c0 6 7 12 7 12ZM12 13a3 3 0 1 0 0-6 3 3 0 0 0 0 6Z"/></svg><span><strong>Where we are</strong>14 Farnborough Rd, Clifton, Nottingham NG11 9AT</span></div>
+      <div class="contact-row"><svg class="ic" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22a10 10 0 1 0 0-20 10 10 0 0 0 0 20ZM12 7v5l3.5 2"/></svg><span><strong>Opening hours</strong>Open 24 hours — call any time</span></div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <div>
+      <strong>Nottingham Landscapes</strong><br>
+      14 Farnborough Rd, Clifton, Nottingham NG11 9AT · 07552 785666
+      <p class="note">Concept website designed for Nottingham Landscapes by Client Acquisition. This is a proposal, not the business's official website. Business details shown are from their public Google Business Profile.</p>
+    </div>
+    <div>&copy; 2026 Nottingham Landscapes</div>
+  </div>
+</footer>
+
+</body>
+</html>
